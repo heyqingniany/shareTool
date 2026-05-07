@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+client/dist/
+
+# Data (user content - do not commit)
+server/sharetool.db
+server/sharetool.db-*
+server/uploads/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# WorkBuddy
+.workbuddy/

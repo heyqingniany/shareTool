@@ -1,0 +1,139 @@
+  â€¢ electron-builder  version=26.8.1 os=10.0.19045
+  â€¢ loaded configuration  file=package.json ("build" field)
+  â€¢ author is missed in the package.json  appPackageFile=d:\shareTool\client\package.json
+  â€¢ executing @electron/rebuild  electronVersion=41.3.0 arch=x64 buildFromSource=false workspaceRoot=d:\shareTool\client projectDir=./ appDir=./
+  â€¢ installing native dependencies  arch=x64
+  â€¢ completed installing native dependencies
+  â€¢ packaging       platform=win32 arch=x64 electron=41.3.0 appOutDir=dist-electron\win-unpacked
+  â€¢ searching for node modules  pm=npm searchDir=d:\shareTool\client
+(node:8228) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+  â€¢ duplicate dependency references  dependencies=["call-bind-apply-helpers@1.0.2","es-object-atoms@1.1.1","hasown@2.0.3","hasown@2.0.3","vue@3.5.33","vue@3.5.33","vue@3.5.33","@babel/parser@7.29.2","@vue/compiler-core@3.5.33","@vue/compiler-dom@3.5.33","@vue/compiler-dom@3.5.33","@vue/reactivity@3.5.33","@vue/compiler-ssr@3.5.33","vue@3.5.33"]
+  â€¢ updating asar integrity executable resource  executablePath=dist-electron\win-unpacked\ShareTool.exe
+  â€¢ default Electron icon is used  reason=application icon is not set
+  â€¢ downloading     url=https://github.com/electron-userland/electron-builder-binaries/releases/download/winCodeSign-2.6.0/winCodeSign-2.6.0.7z size=5.6 MB parts=1
+  â€¢ downloaded      url=https://github.com/electron-userland/electron-builder-binaries/releases/download/winCodeSign-2.6.0/winCodeSign-2.6.0.7z duration=2m52.171s
+  â¨¯ cannot execute  cause=exit status 2
+                    out=
+    7-Zip (a) 21.07 (x64) : Copyright (c) 1999-2021 Igor Pavlov : 2021-12-26
+    
+    Scanning the drive for archives:
+    1 file, 5635384 bytes (5504 KiB)
+    
+    Extracting archive: C:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign\489864907.7z
+    --
+    Path = C:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign\489864907.7z
+    Type = 7z
+    Physical Size = 5635384
+    Headers Size = 1492
+    Method = LZMA2:24m LZMA:20 BCJ2
+    Solid = +
+    Blocks = 2
+    
+    
+    Sub items Errors: 2
+    
+    Archives with Errors: 1
+    
+    Sub items Errors: 2
+    
+                    errorOut=ERROR: Cannot create symbolic link : ¿Í»§¶ËÃ»ÓÐËùÐèµÄÌØÈ¨¡£ : C:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign\489864907\darwin\10.12\lib\libcrypto.dylib
+    ERROR: Cannot create symbolic link : ¿Í»§¶ËÃ»ÓÐËùÐèµÄÌØÈ¨¡£ : C:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign\489864907\darwin\10.12\lib\libssl.dylib
+    
+                    command='d:\shareTool\client\node_modules\7zip-bin\win\x64\7za.exe' x -snld -bd 'C:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign\489864907.7z' '-oC:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign\489864907'
+                    workingDir=C:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign
+  â¨¯ Get "https://github.com/electron-userland/electron-builder-binaries/releases/download/winCodeSign-2.6.0/winCodeSign-2.6.0.7z": read tcp 192.168.31.10:64360->20.205.243.166:443: wsarecv: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+github.com/develar/app-builder/pkg/download.(*Downloader).follow.func1
+	/Users/runner/work/app-builder/app-builder/pkg/download/downloader.go:206
+github.com/develar/app-builder/pkg/download.(*Downloader).follow
+	/Users/runner/work/app-builder/app-builder/pkg/download/downloader.go:234
+github.com/develar/app-builder/pkg/download.(*Downloader).DownloadNoRetry
+	/Users/runner/work/app-builder/app-builder/pkg/download/downloader.go:128
+github.com/develar/app-builder/pkg/download.(*Downloader).Download
+	/Users/runner/work/app-builder/app-builder/pkg/download/downloader.go:112
+github.com/develar/app-builder/pkg/download.DownloadArtifact
+	/Users/runner/work/app-builder/app-builder/pkg/download/artifactDownloader.go:107
+github.com/develar/app-builder/pkg/download.downloadFromGithub
+	/Users/runner/work/app-builder/app-builder/pkg/download/tool.go:63
+github.com/develar/app-builder/pkg/download.DownloadWinCodeSign
+	/Users/runner/work/app-builder/app-builder/pkg/download/tool.go:58
+github.com/develar/app-builder/pkg/rcedit.editResources
+	/Users/runner/work/app-builder/app-builder/pkg/rcedit/rcedit.go:30
+github.com/develar/app-builder/pkg/rcedit.ConfigureCommand.func1
+	/Users/runner/work/app-builder/app-builder/pkg/rcedit/rcedit.go:25
+github.com/alecthomas/kingpin.(*actionMixin).applyActions
+	/Users/runner/go/pkg/mod/github.com/alecthomas/kingpin@v2.2.6+incompatible/actions.go:28
+github.com/alecthomas/kingpin.(*Application).applyActions
+	/Users/runner/go/pkg/mod/github.com/alecthomas/kingpin@v2.2.6+incompatible/app.go:557
+github.com/alecthomas/kingpin.(*Application).execute
+	/Users/runner/go/pkg/mod/github.com/alecthomas/kingpin@v2.2.6+incompatible/app.go:390
+github.com/alecthomas/kingpin.(*Application).Parse
+	/Users/runner/go/pkg/mod/github.com/alecthomas/kingpin@v2.2.6+incompatible/app.go:222
+main.main
+	/Users/runner/work/app-builder/app-builder/main.go:90
+runtime.main
+	/Users/runner/hostedtoolcache/go/1.21.13/arm64/src/runtime/proc.go:267
+runtime.goexit
+	/Users/runner/hostedtoolcache/go/1.21.13/arm64/src/runtime/asm_amd64.s:1650  
+  â€¢ downloading     url=https://github.com/electron-userland/electron-builder-binaries/releases/download/winCodeSign-2.6.0/winCodeSign-2.6.0.7z size=5.6 MB parts=1
+  â€¢ downloaded      url=https://github.com/electron-userland/electron-builder-binaries/releases/download/winCodeSign-2.6.0/winCodeSign-2.6.0.7z duration=53.281s
+  â¨¯ cannot execute  cause=exit status 2
+                    out=
+    7-Zip (a) 21.07 (x64) : Copyright (c) 1999-2021 Igor Pavlov : 2021-12-26
+    
+    Scanning the drive for archives:
+    1 file, 5635384 bytes (5504 KiB)
+    
+    Extracting archive: C:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign\921151315.7z
+    --
+    Path = C:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign\921151315.7z
+    Type = 7z
+    Physical Size = 5635384
+    Headers Size = 1492
+    Method = LZMA2:24m LZMA:20 BCJ2
+    Solid = +
+    Blocks = 2
+    
+    
+    Sub items Errors: 2
+    
+    Archives with Errors: 1
+    
+    Sub items Errors: 2
+    
+                    errorOut=ERROR: Cannot create symbolic link : ¿Í»§¶ËÃ»ÓÐËùÐèµÄÌØÈ¨¡£ : C:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign\921151315\darwin\10.12\lib\libcrypto.dylib
+    ERROR: Cannot create symbolic link : ¿Í»§¶ËÃ»ÓÐËùÐèµÄÌØÈ¨¡£ : C:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign\921151315\darwin\10.12\lib\libssl.dylib
+    
+                    command='d:\shareTool\client\node_modules\7zip-bin\win\x64\7za.exe' x -snld -bd 'C:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign\921151315.7z' '-oC:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign\921151315'
+                    workingDir=C:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign
+  â€¢ downloading     url=https://github.com/electron-userland/electron-builder-binaries/releases/download/winCodeSign-2.6.0/winCodeSign-2.6.0.7z size=5.6 MB parts=1
+  â€¢ downloaded      url=https://github.com/electron-userland/electron-builder-binaries/releases/download/winCodeSign-2.6.0/winCodeSign-2.6.0.7z duration=1m24.349s
+  â¨¯ cannot execute  cause=exit status 2
+                    out=
+    7-Zip (a) 21.07 (x64) : Copyright (c) 1999-2021 Igor Pavlov : 2021-12-26
+    
+    Scanning the drive for archives:
+    1 file, 5635384 bytes (5504 KiB)
+    
+    Extracting archive: C:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign\541584779.7z
+    --
+    Path = C:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign\541584779.7z
+    Type = 7z
+    Physical Size = 5635384
+    Headers Size = 1492
+    Method = LZMA2:24m LZMA:20 BCJ2
+    Solid = +
+    Blocks = 2
+    
+    
+    Sub items Errors: 2
+    
+    Archives with Errors: 1
+    
+    Sub items Errors: 2
+    
+                    errorOut=ERROR: Cannot create symbolic link : ¿Í»§¶ËÃ»ÓÐËùÐèµÄÌØÈ¨¡£ : C:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign\541584779\darwin\10.12\lib\libcrypto.dylib
+    ERROR: Cannot create symbolic link : ¿Í»§¶ËÃ»ÓÐËùÐèµÄÌØÈ¨¡£ : C:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign\541584779\darwin\10.12\lib\libssl.dylib
+    
+                    command='d:\shareTool\client\node_modules\7zip-bin\win\x64\7za.exe' x -snld -bd 'C:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign\541584779.7z' '-oC:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign\541584779'
+                    workingDir=C:\Users\Administrator\AppData\Local\electron-builder\Cache\winCodeSign
